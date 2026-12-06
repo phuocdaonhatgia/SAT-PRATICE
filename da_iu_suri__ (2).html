@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>da iu suri 💗</title>
+<link rel="stylesheet" href="upgrade.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;600;700&family=Mali:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff5c8a;--deep:#c2185b;--blush:#ffe3ec;--cream:#fffaf2;--lav:#d9c7ff;--ink:#6b2b45;--soft:#a05b79}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;font-family:Quicksand,system-ui,sans-serif;color:var(--ink);background:radial-gradient(circle at 15% 10%,#ffd1e1 0,transparent 45%),radial-gradient(circle at 90% 85%,#e6d5ff 0,transparent 45%),linear-gradient(160deg,#fff0f5,#ffe3ec 55%,#ffeef6);overflow-x:hidden}
+button,input,textarea{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div id="hearts" aria-hidden="true"></div>
+<div id="popLayer" aria-hidden="true"></div>
+<style>
+#popLayer{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.pop{position:absolute;bottom:-300px;width:clamp(84px,17vw,150px);height:auto;padding:6px;border-radius:20px;
+  background:linear-gradient(135deg,#ff9ec0,#c9a7ff);border:4px solid #fff;
+  box-shadow:0 0 0 3px #ff5c8a,0 10px 26px rgba(194,24,91,.4);
+  opacity:0;animation:riseimg linear forwards}
+@keyframes riseimg{
+  0%{transform:translate(0,0) rotate(var(--r)) scale(.85);opacity:0}
+  8%{opacity:1}
+  92%{opacity:1}
+  100%{transform:translate(var(--dx),calc(-100vh - 360px)) rotate(calc(var(--r) * -1)) scale(1);opacity:0}}
+</style>
+
+<style>
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#hearts span{position:absolute;bottom:-40px;opacity:.0;animation:rise linear infinite;filter:drop-shadow(0 2px 4px rgba(255,92,138,.25))}
+@keyframes rise{0%{transform:translateY(0) translateX(0) rotate(-10deg);opacity:0}10%{opacity:.75}90%{opacity:.6}100%{transform:translateY(-115vh) translateX(var(--dx)) rotate(14deg);opacity:0}}
+.hero{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;padding:3rem 1.2rem 2rem;text-align:center}
+.tag{font-weight:700;letter-spacing:.18em;font-size:.8rem;text-transform:uppercase;color:var(--soft)}
+.title{font-family:Pacifico,cursive;font-weight:400;font-size:clamp(3.6rem,15vw,9.5rem);line-height:1.05;background:linear-gradient(120deg,#ff5c8a,#ff8fb1 45%,#b388ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 14px rgba(255,92,138,.3));animation:float 5s ease-in-out infinite;padding:.1em .15em}
+.title .hrt{display:inline-block;font-size:.5em;vertical-align:.35em;animation:beat 1.3s ease-in-out infinite;-webkit-text-fill-color:initial}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}
+.sub{color:var(--soft);font-weight:600;font-size:1.05rem}
+.love-btn{margin-top:.6rem;border:0;cursor:pointer;padding:1rem 2rem;border-radius:999px;font-weight:700;font-size:1.15rem;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,#ff6f9c,#ff4d86);box-shadow:0 10px 0 #d9376f,0 18px 30px rgba(255,77,134,.35);transition:transform .15s,box-shadow .15s;animation:wiggle 3.2s ease-in-out infinite}
+.love-btn:hover{transform:translateY(-3px) scale(1.03)}
+.love-btn:active{transform:translateY(7px);box-shadow:0 3px 0 #d9376f,0 8px 14px rgba(255,77,134,.3)}
+.love-btn:focus-visible,.send:focus-visible,.agree:focus-visible,.sign-btn:focus-visible,.chip:focus-visible,.x:focus-visible{outline:3px solid #b388ff;outline-offset:3px}
+@keyframes wiggle{0%,86%,100%{rotate:0deg}90%{rotate:-3deg}94%{rotate:3deg}97%{rotate:-2deg}}
+</style>
+<main class="hero">
+  <div class="tag">✦ Ánh sáng của đời anh ✦</div>
+  <h1 class="title">Da iu Suri <span class="hrt">💗</span></h1>
+  <p class="sub">Cảm ơn Suri đã đến bên cuộc đời Panda</p>
+  <button class="love-btn" id="openBtn" type="button">💌 my love commitment</button>
+
+  <style>
+  .notes{width:min(440px,100%);margin-top:1.6rem;padding:1.2rem 1.2rem 1.1rem;border-radius:26px;background:rgba(255,255,255,.7);backdrop-filter:blur(8px);box-shadow:0 14px 34px rgba(194,24,91,.12),inset 0 0 0 2px rgba(255,255,255,.8);text-align:left;position:relative}
+  .notes::before{content:"";position:absolute;top:-11px;left:50%;translate:-50% 0;width:90px;height:22px;border-radius:6px;background:repeating-linear-gradient(45deg,#ffc2d6 0 8px,#fff 8px 16px);opacity:.9;rotate:-2deg}
+  .notes h2{font-family:Mali,cursive;font-size:1.15rem;font-weight:600;margin-bottom:.2rem;text-align:center}
+  .notes p.hint{font-size:.85rem;color:var(--soft);text-align:center;margin-bottom:.7rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-bottom:.7rem}
+  .chip{border:0;cursor:pointer;padding:.38rem .75rem;border-radius:999px;background:#ffe9f1;color:var(--deep);font-weight:600;font-size:.85rem;transition:transform .12s,background .12s}
+  .chip:hover{transform:translateY(-2px) rotate(-2deg);background:#ffd6e5}
+  .notes textarea{width:100%;min-height:96px;resize:vertical;padding:.8rem .9rem;border-radius:16px;border:2px dashed #ffb3cc;background:#fffafc;font-family:Mali,cursive;font-size:.98rem;line-height:1.5}
+  .notes textarea:focus{outline:none;border-style:solid;border-color:var(--pink)}
+  .send,.agree{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;text-decoration:none;border:0;cursor:pointer;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;color:#fff;background:linear-gradient(135deg,#b388ff,#ff6f9c);box-shadow:0 6px 0 #8a5fd6;transition:transform .12s,box-shadow .12s,opacity .2s}
+  .send:hover:not([aria-disabled=true]),.agree:hover:not([aria-disabled=true]){transform:translateY(-2px)}
+  .send:active:not([aria-disabled=true]),.agree:active:not([aria-disabled=true]){transform:translateY(5px);box-shadow:0 1px 0 #8a5fd6}
+  .send[aria-disabled=true],.agree[aria-disabled=true]{opacity:.45;cursor:not-allowed;filter:grayscale(.3)}
+  .row{display:flex;justify-content:center;margin-top:.8rem}
+  .status{margin-top:.7rem;font-size:.85rem;font-weight:600;color:var(--deep);text-align:center;min-height:1.2em}
+  .status button{margin-left:.4rem;border:0;background:#ffe9f1;color:var(--deep);border-radius:999px;padding:.2rem .6rem;font-weight:700;cursor:pointer;font-size:.8rem}
+  </style>
+  <section class="notes" aria-labelledby="notesTitle">
+    <h2 id="notesTitle">💭 để lại vài lời nhắn cho panda nè</h2>
+    <p class="hint">nhắn gì cũng được nha béee, be yourself</p>
+    <div class="chips" id="chips"></div>
+    <textarea id="noteText" aria-label="Lời nhắn" placeholder="Viết gì đó thật dễ thương..."></textarea>
+    <div class="row"><a class="send" id="noteSend" role="button" aria-disabled="true" target="_blank" rel="noopener noreferrer">gửi note 💌</a></div>
+    <div class="status" id="noteStatus" aria-live="polite"></div>
+  </section>
+
+  <input id="toInput" type="hidden">
+</main>
+
+<style>
+.overlay{position:fixed;inset:0;z-index:10;display:none;align-items:flex-start;justify-content:center;padding:1.2rem;overflow-y:auto;background:rgba(255,190,214,.55);backdrop-filter:blur(7px)}
+.overlay.on{display:flex;animation:fade .35s ease}
+@keyframes fade{from{opacity:0}}
+.letter{position:relative;width:min(560px,100%);margin:auto;background:var(--cream);border-radius:20px;padding:2.6rem 1.6rem 1.6rem;box-shadow:0 30px 60px rgba(194,24,91,.3),0 0 0 6px #fff;background-image:repeating-linear-gradient(transparent 0 31px,rgba(255,150,185,.28) 31px 32px);animation:slide .7s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes slide{from{transform:translateY(60px) rotate(-3deg) scale(.9);opacity:0}}
+.seal{position:absolute;top:-26px;left:50%;translate:-50% 0;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;background:radial-gradient(circle at 35% 30%,#ff8fb1,#d9376f);box-shadow:0 6px 12px rgba(217,55,111,.4);animation:pop .6s .35s both cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:scale(0)}}
+.x{position:absolute;top:.6rem;right:.7rem;width:36px;height:36px;border:0;border-radius:50%;background:#ffe3ec;color:var(--deep);font-size:1.1rem;cursor:pointer}
+.l-title{font-family:Pacifico,cursive;text-align:center;color:var(--deep);font-size:1.5rem;margin-bottom:.8rem}
+#letterText{font-family:Mali,cursive;font-size:1.02rem;line-height:32px;white-space:pre-wrap;min-height:200px}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--pink);vertical-align:-.2em;margin-left:2px;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.skip{display:block;margin:.6rem auto 0;border:0;background:none;color:var(--soft);font-weight:600;cursor:pointer;text-decoration:underline}
+.sign-zone{margin-top:1.2rem;padding-top:1rem;border-top:2px dashed #ffb3cc;text-align:center;display:none}
+.sign-zone.show{display:block;animation:fade .8s ease}
+.sign-zone .lbl{font-weight:700;color:var(--soft);font-size:.85rem;margin-bottom:.6rem}
+.sign-line{display:flex;align-items:center;justify-content:center;gap:.9rem}
+.sign-btn{width:58px;height:58px;flex:none;border-radius:16px;border:3px solid #ff8fb1;background:#fff;cursor:pointer;display:grid;place-items:center;transition:transform .15s,background .2s}
+.sign-btn:hover{transform:rotate(-6deg) scale(1.06)}
+.sign-btn[aria-pressed=true]{background:#ff5c8a;border-color:#ff5c8a}
+.sign-btn svg{width:34px;height:34px}
+.sign-btn path{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .45s ease .05s}
+.sign-btn[aria-pressed=true] path{stroke-dashoffset:0}
+.sig{min-width:150px;height:58px;border-bottom:2px solid #ffb3cc;display:flex;align-items:flex-end;justify-content:center;font-family:Pacifico,cursive;font-size:1.9rem;color:var(--deep);clip-path:inset(0 100% 0 0);transition:clip-path 1s ease}
+.sig.on{clip-path:inset(0 0 0 0)}
+.agree-row{margin-top:1rem}
+.copyright-free{display:none}
+</style>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Lời cam kết tình yêu">
+  <article class="letter">
+    <div class="seal" aria-hidden="true">💗</div>
+    <button class="x" id="closeBtn" type="button" aria-label="Đóng thư">✕</button>
+    <div class="l-title">my love commitment</div>
+    <div id="letterWrap"><span id="letterText"></span><span class="caret" id="caret" aria-hidden="true"></span></div>
+    <button class="skip" id="skipBtn" type="button">bỏ qua hiệu ứng ⏭</button>
+    <div class="sign-zone" id="signZone">
+      <div class="lbl">chữ ký của em ✍️ — chạm vào ô vuông để ký</div>
+      <div class="sign-line">
+        <button class="sign-btn" id="signBtn" type="button" aria-pressed="false" aria-label="Ký tên đồng ý">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 21 L16 30 L33 10"/></svg>
+        </button>
+        <div class="sig" id="sig">Suri</div>
+      </div>
+      <div class="row agree-row"><a class="agree" id="agreeBtn" role="button" aria-disabled="true" target="_blank" rel="noopener noreferrer">đồng ý 💖</a></div>
+      <div class="status" id="agreeStatus" aria-live="polite"></div>
+    </div>
+  </article>
+</div>
+
+<script>
+/* ====== CHỈNH Ở ĐÂY ====== */
+const TO_EMAIL = "nhatgiaphuoc.dao@gmail.com";   // Gmail nhận (cố định)
+/* EmailJS: điền 3 dòng này để mail TỰ GỬI (hướng dẫn trong tin nhắn). Để trống = mở Gmail soạn sẵn như cũ */
+const EMAILJS_PUBLIC_KEY  = "unu03h4pHqt3IvKSZ";
+const EMAILJS_SERVICE_ID  = "service_ksjfppu";
+const EMAILJS_TEMPLATE_ID = "template_end47i8";
+const POP_IMAGES = [" 23654_17883538326689953_4155547378678143553_n.png", "831423732_17883604791689953_5062049455145393694_n.png", "834318490_17883538275689953_1615375476880757572_n.png", "834834446_17883538893689953_112528252099296949_n.png", "834902902_18049053437807882_4227653713696132470_n.png", "839960393_17884545414689953_8513698809183262283_n.png", "845977205_17884666044689953_5880563413860864202_n.png", "848650287_18050511668807882_3161426512641975534_n.png", "886375987_17888128347689953_2991020083069426233_n.png", "891955315_17888768286689953_5803151998441480509_n.png", "935722455_1153493137397171_3283571162220112714_n.png", "936800659_1464661588449709_8353432621987381787_n.png", "937193182_18057223838807882_8437424065629232204_n.png"];  // ảnh bay lên (để cùng thư mục với file html)
+const LETTER = `Gửi Suri iu dấu,
+6/12/2026
+
+Cảm ơn Suri đã ở bên cạnh da trong suốt 6 tháng vừa rồi, Suri cho Panda cảm giác được yêu, được truyền động lực. Còn nhớ cái ngày mà Suri đang ôn IELTS, Suri bảo là Suri khóc lúc đó thì da cũng khóc luôn đó *(hihi mít ướt) là biết da iu Suri nhiều đến mức nào rồi đó =))). Suri mãi là một người bạn gái xứng đáng mà panda được nhận, dù nhiều khi mình không giống nhau, mình không cùng chung một tần số, dù nhiều khi là Suri phải khóc nhiều. Nhưng mà panda vẫn đang trong hành trình để chinh phục trái tim của Suri đây.
+
+Suri là người bạn gái cute và xinh đẹp nhất trên thế giới. Suri đừng ngại nhaaa, tại Suri cuteeee thậtt đấyyy
+
+Panda sẽ thay đổi vì Suri bởi vì Suri là người bạn gái tuyệt vời nhấtttttttt trên thế giới (từ 1 đến 10) không có từ nào để miêu tả sự tuyệt vời nàyyyy.
+
+Panda sẽ không còn đùa giỡn to tiếng với bạn trong giờ học nữa, da hứa với Suri rằng là da sẽ tập trung học chăm chỉ hơn.
+
+Da hứa sẽ nghe lời Suri, da sẽ tôn trọng Suri nhiềuu, nếu Suri không thích cái gì thì cứ nói da để đa chấn chỉnh lại bản thân nhaaaa.
+Da sẽ là một người bạn trai
+
+Nếu Suri đồng ý, hãy ký tên bên dưới nhaa. Lời hứa này có hiệu lực từ hôm nay đến mãi mãi 💗
+Hai đứa mình cùng cố gắng để đạt những mục tiêu cùng nhau nhaa.
+
+Người iuu Suri nhất trên thế giới,
+Panda`;
+const QUICK_NOTES = ["Suri đang rất là vui nèee 🥰","Panda nay làm cái dì dọo?","Suri đang cười nèe 😊","Ôm cái nè 🤗","Suri iu da 💗"];
+/* ========================= */
+
+const $ = id => document.getElementById(id);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* tim bay nền */
+(function(){
+  const box = $("hearts"), faces = ["💗","💖","💕","🌸","✨","🤍","💞"];
+  for(let i=0;i<20;i++){
+    const s = document.createElement("span");
+    s.textContent = faces[i % faces.length];
+    s.style.left = (Math.random()*100)+"%";
+    s.style.fontSize = (14+Math.random()*26)+"px";
+    s.style.animationDuration = (9+Math.random()*11)+"s";
+    s.style.animationDelay = (-Math.random()*18)+"s";
+    s.style.setProperty("--dx",(Math.random()*120-60)+"px");
+    if(reduce){ s.style.bottom = (Math.random()*90)+"%"; s.style.opacity = .35; }
+    box.appendChild(s);
+  }
+})();
+
+/* gmail */
+const toInput = $("toInput");
+function getTo(){ return (TO_EMAIL || toInput.value).trim(); }
+if(!TO_EMAIL) $("setup").hidden = false;
+const validTo = () => /^\S+@\S+\.\S+$/.test(getTo());
+const gmail = (su, body) => "https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(getTo())+"&su="+encodeURIComponent(su)+"&body="+encodeURIComponent(body);
+const stamp = () => new Date().toLocaleString("vi-VN",{dateStyle:"full",timeStyle:"short"});
+
+function setLink(a, href){
+  if(href){ a.href = href; a.setAttribute("aria-disabled","false"); }
+  else { a.removeAttribute("href"); a.setAttribute("aria-disabled","true"); }
+}
+function status(el, text, payload){
+  el.textContent = text;
+  if(payload){
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = "copy nội dung";
+    b.onclick = async () => { try{ await navigator.clipboard.writeText(payload); b.textContent = "đã copy ✓"; }catch(e){ b.textContent = "không copy được"; } };
+    el.appendChild(b);
+  }
+}
+function burst(x,y){
+  if(reduce) return;
+  const faces = ["💗","💖","💕","✨","🌸"];
+  for(let i=0;i<22;i++){
+    const s = document.createElement("span");
+    s.textContent = faces[i%faces.length];
+    s.style.cssText = "position:fixed;z-index:99;pointer-events:none;font-size:"+(16+Math.random()*18)+"px;left:"+x+"px;top:"+y+"px";
+    document.body.appendChild(s);
+    const a = Math.random()*Math.PI*2, d = 80+Math.random()*140;
+    s.animate([{transform:"translate(-50%,-50%) scale(.4)",opacity:1},{transform:"translate("+(Math.cos(a)*d)+"px,"+(Math.sin(a)*d-60)+"px) scale(1.2) rotate("+(Math.random()*90-45)+"deg)",opacity:0}],{duration:1100+Math.random()*500,easing:"cubic-bezier(.2,.8,.3,1)"}).onfinish = () => s.remove();
+  }
+}
+
+/* gửi mail tự động (EmailJS) */
+const emailReady = () => !!(EMAILJS_PUBLIC_KEY && EMAILJS_SERVICE_ID && EMAILJS_TEMPLATE_ID);
+async function sendMail(subject, message){
+  const r = await fetch("https://api.emailjs.com/api/v1.0/email/send",{
+    method:"POST", headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({service_id:EMAILJS_SERVICE_ID,template_id:EMAILJS_TEMPLATE_ID,user_id:EMAILJS_PUBLIC_KEY,
+      template_params:{to_email:TO_EMAIL,subject:subject,message:message,time:stamp()}})
+  });
+  if(!r.ok) throw new Error(r.status+" – "+(await r.text()));
+}
+
+/* ghi chú */
+const noteText = $("noteText"), noteSend = $("noteSend");
+QUICK_NOTES.forEach(t => {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip"; b.textContent = t;
+  b.onclick = () => { noteText.value += (noteText.value && !/\s$/.test(noteText.value) ? " " : "") + t; refresh(); };
+  $("chips").appendChild(b);
+});
+noteText.addEventListener("input", refresh);
+toInput.addEventListener("input", refresh);
+noteSend.addEventListener("click", async e => {
+  if(noteSend.getAttribute("aria-disabled")==="true"){ e.preventDefault(); return; }
+  const r = noteSend.getBoundingClientRect(); burst(r.left+r.width/2, r.top);
+  const body = "Note từ Suri:\n\n"+noteText.value.trim();
+  if(emailReady()){
+    e.preventDefault();
+    status($("noteStatus"), "đang gửi... 💌");
+    try{ await sendMail("💭 Note từ Suri", body+"\n\n🕒 "+stamp()); status($("noteStatus"), "Đã gửi note cho Panda rồi nè 💌"); noteText.value=""; refresh(); }
+    catch(err){ console.error(err); status($("noteStatus"), "Gửi lỗi: "+err.message); }
+  }else{
+    status($("noteStatus"), "Gmail đã mở với lời nhắn của em — nhớ bấm Gửi trong Gmail nha 💌 ", body);
+  }
+});
+
+/* thư */
+const overlay = $("overlay"), out = $("letterText"), caret = $("caret");
+const tn = document.createTextNode(""); out.appendChild(tn);
+let idx = 0, timer = 0, done = false, signed = false;
+
+function finish(){
+  done = true; clearTimeout(timer);
+  tn.data = LETTER; caret.style.display = "none"; $("skipBtn").style.display = "none";
+  $("signZone").classList.add("show");
+  requestAnimationFrame(() => $("signZone").scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"nearest"}));
+}
+function step(){
+  if(idx >= LETTER.length){ finish(); return; }
+  const ch = LETTER[idx++];
+  tn.data += ch;
+  let d = 34 + Math.random()*30;
+  if(/[,;]/.test(ch)) d = 170; else if(/[.!?]/.test(ch)) d = 360; else if(ch === "\n") d = 240;
+  timer = setTimeout(step, d);
+}
+function openLetter(){
+  overlay.classList.add("on"); document.body.style.overflow = "hidden";
+  $("closeBtn").focus({preventScroll:true});
+  if(done) return;
+  if(reduce){ finish(); return; }
+  clearTimeout(timer); timer = setTimeout(step, 900);
+}
+function closeLetter(){
+  overlay.classList.remove("on"); document.body.style.overflow = "";
+  if(!done){ clearTimeout(timer); idx = 0; tn.data = ""; }
+  $("openBtn").focus({preventScroll:true});
+}
+$("openBtn").onclick = openLetter;
+$("closeBtn").onclick = closeLetter;
+$("skipBtn").onclick = finish;
+overlay.addEventListener("click", e => { if(e.target === overlay) closeLetter(); });
+document.addEventListener("keydown", e => { if(e.key === "Escape" && overlay.classList.contains("on")) closeLetter(); });
+
+/* ký tên */
+$("signBtn").onclick = () => {
+  signed = !signed;
+  $("signBtn").setAttribute("aria-pressed", signed);
+  $("sig").classList.toggle("on", signed);
+  if(signed){ const r = $("signBtn").getBoundingClientRect(); burst(r.left+r.width/2, r.top+r.height/2); }
+  $("agreeStatus").textContent = "";
+  refresh();
+};
+$("agreeBtn").addEventListener("click", async e => {
+  if($("agreeBtn").getAttribute("aria-disabled")==="true"){ e.preventDefault(); return; }
+  if(emailReady()){
+    e.preventDefault();
+    status($("noteStatus"), "đang gửi mail... 💌");
+    sendMail("💌 Suri đã đồng ý – My Love Commitment", commitBody())
+      .then(() => status($("noteStatus"), "Panda nhận được rồi nè 💖"))
+      .catch(err => { console.error("Gửi mail lỗi:", err); status($("noteStatus"), "Mail chưa gửi được: "+err.message); });
+  }
+  heartFireworks(3500);
+  /* sau khi pháo xong: đóng thư, reset chữ ký, quay về trang chủ */
+  setTimeout(() => {
+    closeLetter();
+    signed = false;
+    $("signBtn").setAttribute("aria-pressed","false");
+    $("sig").classList.remove("on");
+    $("agreeStatus").textContent = "";
+    refresh();
+    window.scrollTo({top:0, behavior:"smooth"});
+  }, 4200);
+});
+function heartFireworks(ms){
+  const t = setInterval(() => burst(Math.random()*innerWidth*0.8+innerWidth*0.1, Math.random()*innerHeight*0.5+innerHeight*0.1), 250);
+  burst(innerWidth/2, innerHeight/2);
+  setTimeout(() => clearInterval(t), ms);
+}
+/* ảnh pop-up */
+function spawnPop(){
+  const img = new Image();
+  img.src = POP_IMAGES[Math.floor(Math.random()*POP_IMAGES.length)];
+  img.className = "pop";
+  img.style.left = Math.random()*Math.max(innerWidth-160,10)+"px";
+  img.style.animationDuration = (9+Math.random()*6)+"s";
+  img.style.setProperty("--r",(Math.random()*24-12)+"deg");
+  img.style.setProperty("--dx",(Math.random()*160-80)+"px");
+  img.onerror = () => { console.warn("Không tìm thấy ảnh:", img.src); img.remove(); };
+  img.onanimationend = () => img.remove();
+  if(reduce){ img.style.bottom = (10+Math.random()*60)+"%"; img.style.opacity = 1; setTimeout(() => img.remove(), 4000); }
+  $("popLayer").appendChild(img);
+}
+setInterval(spawnPop, 1600); spawnPop();
+function commitBody(){
+  return "💌 MY LOVE COMMITMENT\n\n"+LETTER+"\n\n✔ Suri đã ký tên & đồng ý\n🕒 "+stamp();
+}
+
+function refresh(){
+  const ok = validTo();
+  setLink(noteSend, ok && noteText.value.trim() ? gmail("💭 Note từ Suri", "Note từ Suri:\n\n"+noteText.value.trim()+"\n\n🕒 "+stamp()) : "");
+  setLink($("agreeBtn"), ok && signed ? gmail("💌 Suri đã đồng ý – My Love Commitment", commitBody()) : "");
+}
+refresh();
+</script>
+
+<script src="upgradeModal.js"></script>
+</body>
+</html>
